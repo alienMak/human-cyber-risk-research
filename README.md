@@ -68,6 +68,8 @@ The [literature watch](literature-watch/README.md) collects papers, incident ana
 
 Where topics overlap with this research, the channel provides an accessible route into the underlying questions. Its episode archive documents sources, interpretations, limitations and corrections. It is a separate public engagement project: videos and illustrative demonstrations are not empirical research outputs, participant studies, or evidence validating VISHWAR, and are not part of the scoped literature review.
 
+The first released episode, [You Remembered It. But Can You Prove It?](https://github.com/alienMak/the-side-nobody-asked/blob/main/episodes/ep001-memory.md), explores memory reconstruction and confidence. It raises a related research question about the reliability of retrospective security incident accounts and the role of independent corroboration. The episode evidence notes are preliminary; this connection is a hypothesis, not an empirical cybersecurity finding.
+
 ## Relationship to VISHWAR
 
 This is a separate research repository associated with VISHWAR. It is **not** the VISHWAR application source code, a production dependency, or an official release channel. Nothing in this repository should be treated as a complete description of VISHWAR's implementation.
