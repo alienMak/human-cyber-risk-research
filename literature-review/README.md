@@ -28,3 +28,7 @@ A structured source list is not yet a systematic review. The next stage requires
 ## Focused reading: behavioural transfer
 
 - [Behavioural transfer under uncertainty — research direction and annotated references](../research-notes/behavioural-transfer-under-uncertainty.md): focused reading list with publication links, study findings, limitations and research questions. This is not a completed screening or full-text appraisal; the 2014 background paper is outside the scoped review period.
+
+## Interdisciplinary research directions
+
+- [Socio-technical reading register](socio-technical-reading-register.md) — public literature on control interactions, adaptation, risk culture, learning transfer, human–AI trust and emerging threats. Historical foundations remain outside the scoped review; candidate records await verification and appraisal.
