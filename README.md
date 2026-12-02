@@ -128,3 +128,8 @@ Not all podcast episodes have been transcript-reviewed, and an end-to-end extern
 ## Behavioural transfer and decisions under uncertainty
 
 - [Does cybersecurity learning transfer to unfamiliar decisions?](research-notes/behavioural-transfer-under-uncertainty.md) — my evolving research direction on transferable learning, pressure, legitimate trust, retention, interventions and measurement validity, with an annotated reading register and competing explanations. These are open research questions, not validated findings.
+
+## Human security decisions in changing systems
+
+- [Socio-technical decision resilience](research-notes/socio-technical-decision-resilience.md) — eight connected research questions about behavioural dynamics, trust, context, safeguards, adaptation, collective decisions, AI reliance and interventions, with conceptual diagrams.
+- [Interdisciplinary reading register](literature-review/socio-technical-reading-register.md) — attributed public sources, foundational research and emerging technology reading candidates; not a completed critical appraisal.
