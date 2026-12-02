@@ -23,3 +23,9 @@ A score can make patterns easier to discuss, but it can also hide uncertainty. R
 ## Where this goes next
 
 For each question, I want to document the hypothesis, what evidence would challenge it, the experiment design, and what the results actually showed. If I don't have results yet, I'll say so.
+
+## Behavioural transfer and unfamiliar situations
+
+**Question:** Under what conditions does demonstrated cybersecurity knowledge fail to translate into protective behaviour, and what interventions support durable transfer across unfamiliar situations?
+
+The [extended research direction and reading register](../research-notes/behavioural-transfer-under-uncertainty.md) develops seven related questions about generalisation, contextual pressure, discrimination, retention, feedback, organisational barriers and observation validity. It records competing explanations and evidence that could challenge them.
