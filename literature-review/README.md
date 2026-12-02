@@ -24,3 +24,7 @@ A structured source list is not yet a systematic review. The next stage requires
 ## Further screening
 
 - [Additional 2025 source candidates](2025-additional-source-candidates.md)
+
+## Focused reading: behavioural transfer
+
+- [Behavioural transfer under uncertainty — research direction and annotated references](../research-notes/behavioural-transfer-under-uncertainty.md): focused reading list with publication links, study findings, limitations and research questions. This is not a completed screening or full-text appraisal; the 2014 background paper is outside the scoped review period.
