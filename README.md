@@ -124,3 +124,7 @@ For the latest source checks, new paper appraisals and remaining verification ga
 - [Reproducible Markdown link auditor](scripts/audit_research_links.py) — checks repository paths; optional network checks require running it with --external and manually investigating failures.
 
 Not all podcast episodes have been transcript-reviewed, and an end-to-end external-link audit has not been executed. The notes label these limits rather than implying completed verification.
+
+## Behavioural transfer and decisions under uncertainty
+
+- [Does cybersecurity learning transfer to unfamiliar decisions?](research-notes/behavioural-transfer-under-uncertainty.md) — my evolving research direction on transferable learning, pressure, legitimate trust, retention, interventions and measurement validity, with an annotated reading register and competing explanations. These are open research questions, not validated findings.
