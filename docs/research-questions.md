@@ -29,3 +29,9 @@ For each question, I want to document the hypothesis, what evidence would challe
 **Question:** Under what conditions does demonstrated cybersecurity knowledge fail to translate into protective behaviour, and what interventions support durable transfer across unfamiliar situations?
 
 The [extended research direction and reading register](../research-notes/behavioural-transfer-under-uncertainty.md) develops seven related questions about generalisation, contextual pressure, discrimination, retention, feedback, organisational barriers and observation validity. It records competing explanations and evidence that could challenge them.
+
+## Decisions in changing socio-technical systems
+
+**Question:** How do individual, social, organisational and technological conditions interact to influence security decisions under uncertainty, and which interventions produce durable improvements?
+
+The [eight connected research themes and conceptual diagrams](../research-notes/socio-technical-decision-resilience.md) extend the transfer questions to safeguards, adaptation, anticipation, collective resilience and human–AI judgement. The [reading register](../literature-review/socio-technical-reading-register.md) records the public intellectual influences and remaining evidence checks.
